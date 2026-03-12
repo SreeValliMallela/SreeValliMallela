@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Sree Valli Mallela. 👋<br><br>I'm a Data Analyst with 5+ years of experience transforming raw data into meaningful insights and building scalable analytics solutions.<br><br>My work focuses on end-to-end data workflows — from data ingestion and ETL pipelines to analytics dashboards and machine learning models.<br><br>💡 I enjoy solving real-world business problems using data and turning complex datasets into actionable insights. <br>📂 Portfolio Projects<br><br>Here you'll find projects related to:<br><br>• End-to-end data pipelines  <br>• Data analysis case studies  <br>• Machine learning applications  <br>• SQL optimization and analytics  <br>• Interactive dashboards<br><br>📫 Connect with me<br><br>LinkedIn: https://linkedin.com/in/sreevalli-mallela
+Hi, I'm Sree Valli Mallela. 👋<br><br>I'm a Data Analyst with 5+ years of experience transforming raw data into meaningful insights and building scalable analytics solutions.<br><br>My work focuses on end-to-end data workflows — from data ingestion and ETL pipelines to analytics dashboards and machine learning models.<br><br>💡 I enjoy solving real-world business problems using data and turning complex datasets into actionable insights. <br>📫 Connect with me<br><br>LinkedIn: https://linkedin.com/in/sreevalli-mallela
 
 
 ## 🌐 Socials:
