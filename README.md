@@ -1,6 +1,5 @@
 # 💫 About Me:
 Hi, I'm Sree Valli Mallela. 👋<br><br>I'm a Data Analyst with 5+ years of experience transforming raw data into meaningful insights and building scalable analytics solutions.<br><br>My work focuses on end-to-end data workflows — from data ingestion and ETL pipelines to analytics dashboards and machine learning models.<br><br>💡 I enjoy solving real-world business problems using data and turning complex datasets into actionable insights. <br>📫 Connect with me<br><br>LinkedIn: https://linkedin.com/in/sreevalli-mallela
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=0A66C2&size=28&center=true&vCenter=true&width=600&lines=Hi+I'm+Sree+Valli+Mallela;AI+Enabled+Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Turning+Data+Into+Insights)
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/sreevalli-mallela/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mallelasreevalli@gmail.com) 
@@ -18,7 +17,7 @@ Hi, I'm Sree Valli Mallela. 👋<br><br>I'm a Data Analyst with 5+ years of expe
 
 ![Databricks](https://img.shields.io/badge/Databricks-BigData-red?style=for-the-badge&logo=databricks&logoColor=white)
 ![Spark](https://img.shields.io/badge/ApacheSpark-BigData-orange?style=for-the-badge&logo=apachespark&logoColor=white)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sreevalli-mallela&layout=compact&theme=tokyonight)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=SreeValliMallela&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=SreeValliMallela&theme=dark&hide_border=false)<br/>
